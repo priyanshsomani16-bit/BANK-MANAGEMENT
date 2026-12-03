@@ -1,0 +1,29 @@
+[
+    {
+        "name": "anuj",
+        "age": 22,
+        "Phone": "9752330215",
+        "email": "anuj@",
+        "pin": 7890,
+        "accountNo": "M8(3w5",
+        "balance": 0
+    },
+    {
+        "name": "anuj",
+        "age": 22,
+        "Phone": "9752330215",
+        "email": "anuj@",
+        "pin": 1234,
+        "accountNo": "@L433e",
+        "balance": 0
+    },
+    {
+        "name": "yash ",
+        "age": 23,
+        "Phone": "9617325643",
+        "email": "yash@",
+        "pin": 4321,
+        "accountNo": "!D061X",
+        "balance": 0
+    }
+]
